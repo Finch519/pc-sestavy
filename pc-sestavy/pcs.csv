@@ -1,0 +1,31 @@
+﻿ID;Name;Price;Description;gpu_brand_id;gpu_series;cpu_brand_id;cpu_series;storage_type_id;storage_capacity
+A7K9F3Q8M2Z;Kancelářský počítač Basic;12999;Základní kancelářský počítač;1;UHD Graphics;1; Core i3-10100;1; 512 GB
+R5X8N7C2P4H;Kancelářský počítač Student;13999;Počítač pro studium a online výuku;1;UHD Graphics;1; Core i3-12100;1; 1 TB
+M9Q4F8ZK7A2;Kancelářský počítač Plus;16999;Rychlý kancelářský počítač;1;UHD Graphics;1; Core i5-10400;1; 1 TB
+C2H8XK9F5M7;Kancelářský počítač Pro;18999;Kancelářská sestava pro multitasking;2;Radeon Vega;2; Ryzen 5 3600;2; 1 TB
+Z7P4M2A9Q8K;Domácí počítač Basic;15999;Domácí počítač pro běžné použití;2;Radeon Vega;2; Ryzen 3 3200G;1; 512 GB
+N8FZ2H7C9Q5;Domácí multimediální počítač;18999;Multimediální počítač pro rodinu;2;Radeon Vega;2; Ryzen 5 5600G;2; 1 TB
+Q9A2M7KZ8F4;Domácí počítač Plus;20999;Rychlý domácí počítač;1;UHD Graphics;1; Core i5-11400;3; 1 TB + 2 TB
+H5Z8QF2C7A9;Herní počítač Entry;22999;Základní herní sestava;3;GTX 1650;1; Core i5-10400F;4; 1 TB
+F7M2Q8Z9K5A;Herní počítač Starter;24999;Herní PC pro nenáročné hráče;3;GTX 1660;2; Ryzen 5 3600;1; 1 TB
+K9A8M7F2ZQ4;Herní počítač Lite;26999;Herní počítač pro Full HD hraní;2;Radeon RX 6600;2; Ryzen 5 5600;2; 1 TB
+X8C7H5M2Q9Z;Herní počítač Střed;29999;Vyvážený herní počítač;3;RTX 2060;1; Core i5-12400;3; 512 GB + 1 TB
+A9QZK2F7M8H;Herní počítač Plus;32999;Moderní herní sestava;3;RTX 3060;2; Ryzen 5 5600X;2; 1 TB
+M2Z7F9Q8A5K;Herní počítač Advanced;35999;Výkonný herní počítač;2;Radeon RX 6700 XT;2; Ryzen 7 3700X;5; 2 TB
+Q8A9M2Z7KHF;Herní počítač Pro;39999;Herní PC pro vysoké detaily;3;RTX 3070;1; Core i7-11700;6; 1 TB + 2 TB
+ZK5Q9M7A8F2;Herní počítač Ultra;42999;Výkonná herní sestava;3;RTX 4070;2; Ryzen 7 5800X;5; 2 TB
+C9FQZ5A7K8M;Počítač pro tvůrce Start;31999;PC pro grafiku a editaci;3;RTX 3050;1; Core i5-12600K;1; 2 TB
+7MZQF2A9K8H;Počítač pro tvůrce Plus;37999;Počítač pro střih videa;3;RTX 4060;2; Ryzen 7 7700X;2; 2 TB
+F2Q8Z7M5A9K;Počítač pro tvůrce Pro;45999;Profesionální pracovní sestava;3;RTX 4060 Ti;1; Core i7-12700K;7; 2 TB + 2 TB
+A8M9Q7FZK2H;Počítač pro tvůrce Ultra;54999;Výkonný PC pro náročnou tvorbu;3;RTX 4080;2; Ryzen 9 7900X;8; 4 TB
+Z9KQ8M2F7A5;Pracovní stanice Basic;49999;Základní pracovní stanice;3;RTX A2000;1; Core i7-11700;2; 2 TB
+Q2F7A9Z8K5M;Pracovní stanice Plus;57999;Pracovní stanice pro CAD;3;RTX A3000;2; Ryzen 9 5900X;9; 2 TB
+M7A9KZ2Q8F5;Pracovní stanice Pro;69999;Profesionální pracovní stanice;3;RTX A4000;1; Core i9-12900K;2; 4 TB
+8ZQF7M2A9K5;Kompaktní kancelářský počítač;14999;Kompaktní kancelářský počítač;1;UHD Graphics;1; Core i3-10100;1; 512 GB
+K2A8FZ9Q7M5;Kompaktní domácí počítač;16999;Malý domácí počítač;2;Radeon Vega;2; Ryzen 5 5600G;1; 1 TB
+Q7M9F2ZKA85;Tichý kancelářský počítač;17999;Tichý kancelářský počítač;1;UHD Graphics;1; Core i5-11400;2; 1 TB
+FZ2K7A8Q9M5;Tichý domácí počítač;19999;Tichý domácí počítač;2;Radeon Vega;2; Ryzen 5 5600;2; 2 TB
+M5Q7Z9F2KA8;Levný herní počítač;21999;Levná herní sestava;3;GTX 1650;2; Ryzen 5 3600;3; 1 TB + 2 TB
+A2Z9KQ7M8F5;Počítač pro streamování;36999;PC pro hraní a streamování;3;RTX 3060 Ti;1; Core i7-13700K;5; 2 TB
+QF8MZ27A9K5;Extrémní herní počítač;64999;Extrémně výkonný herní PC;3;RTX 4080;1; Core i9-13900K;8; 4 TB
+ZQ9M8F2A7K5;Ultimátní herní počítač;79999;Nejvýkonnější herní sestava;3;RTX 4090;1; Core i9-14900K;8; 8 TB

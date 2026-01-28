@@ -1,0 +1,10 @@
+﻿ID;storage_type
+1;SSD 
+2;NVMe SSD 
+3;SSD + HDD 
+4;HDD 
+5;NVMe SSD (PCIe 4.0) 
+6;NVMe SSD + HDD 
+7;NVMe SSD + SSD 
+8;NVMe SSD (PCIe 5.0) 
+9;RAID 1 (HDD) 
